@@ -1,0 +1,1 @@
+Small addon for Hour of Twilight server that modifies item tooltip to show item display for weapons and armors, and, if appearance is collected, additional indicator. Holding Ctrl when item tooltip is displayed shows additional popup frame with character model displaying said item's appearance.
