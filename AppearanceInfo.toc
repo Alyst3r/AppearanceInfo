@@ -1,0 +1,7 @@
+## Interface: 30300
+## Title: AppearanceInfo
+## Version: 1.1
+## Notes: Adds item appearance id to item tooltip
+## Author: Aleist3r
+
+AppearanceInfo.lua
